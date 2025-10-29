@@ -1,6 +1,19 @@
 import React from 'react'
 import {data} from '../restApi.json'
+import { useCart } from '../context/CartContext'
+import { FaShoppingCart, FaCheck } from 'react-icons/fa'
+
 const Menu = () => {
+  const { addToCart, cartItems } = useCart();
+  
+  const isInCart = (dishId) => {
+    return cartItems.some(item => item.id === dishId);
+  };
+
+  const handleAddToCart = (dish) => {
+    addToCart(dish);
+  };
+
   return (
     <>
       <section className='menu' id='menu'>
@@ -15,7 +28,24 @@ const Menu = () => {
                         <div className="card" key={element.id}>
                                 <img src={element.image} alt={element.title} />
                                 <h3>{element.title}</h3>
-                                <button>{element.category}</button>
+                                <div className="card-info">
+                                    <span className="category-badge">{element.category}</span>
+                                    <span className="price">${element.price.toFixed(2)}</span>
+                                </div>
+                                <button 
+                                    className={`add-to-cart-btn ${isInCart(element.id) ? 'in-cart' : ''}`}
+                                    onClick={() => handleAddToCart(element)}
+                                >
+                                    {isInCart(element.id) ? (
+                                        <>
+                                            <FaCheck /> Added to Cart
+                                        </>
+                                    ) : (
+                                        <>
+                                            <FaShoppingCart /> Add to Cart
+                                        </>
+                                    )}
+                                </button>
                         </div>
                     ))
                 }   
