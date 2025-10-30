@@ -25,49 +25,57 @@
                 "id": 1,
                 "image": "./dinner1.jpeg",
                 "title": "ROASTED LAMB RUMP",
-                "category": "Dinner"
+                "category": "Dinner",
+                "price": 24.99
             },
             {
                 "id": 2,
                 "image": "./dinner2.png",
                 "title": "CITRUS CURED SALMON",
-                "category": "Dinner"
+                "category": "Dinner",
+                "price": 22.99
             },
             {
                 "id": 3,
                 "image": "./breakfast1.png",
                 "title": "PAN SEARED SEA BASS",
-                "category": "Breakfast"
+                "category": "Breakfast",
+                "price": 18.99
             },
             {
                 "id": 4,
                 "image": "./dinner3.png",
                 "title": "STUFFED STRAWBERRY",
-                "category": "Dinner"
+                "category": "Dinner",
+                "price": 12.99
             },
             {
                 "id": 5,
                 "image": "./lunch1.png",
                 "title": "BEEF BURGER MEAL",
-                "category": "Lunch"
+                "category": "Lunch",
+                "price": 15.99
             },
             {
                 "id": 6,
                 "image": "./dinner4.png",
                 "title": "MUSSELS SOUP",
-                "category": "Dinner"
+                "category": "Dinner",
+                "price": 16.99
             },
             {
                 "id": 7,
                 "image": "./dinner5.png",
                 "title": "ITALIAN SPAGHETTI",
-                "category": "Dinner"
+                "category": "Dinner",
+                "price": 14.99
             },
             {
                 "id": 8,
                 "image": "./dinner6.png",
                 "title": "GRILLED FISH",
-                "category": "Dinner"
+                "category": "Dinner",
+                "price": 21.99
             }
         ],
         "team": [
